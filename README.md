@@ -20,7 +20,7 @@ without telemetry or automatic network transmission.
 
 ## Download
 
-Download **Q-Capture v1.3.0** from the [draft release page](https://github.com/wangdigi/Q-Capture-Releases/releases/tag/untagged-d39c8c514b15996bf5a1).
+Download **Q-Capture v1.3.0** from the [latest release](https://github.com/wangdigi/Q-Capture-Releases/releases/tag/v1.3.0).
 The portable Windows x64 ZIP needs no installer or administrator privileges.
 
 The current executable is **not Authenticode-signed**. Verify the supplied
