@@ -1,42 +1,76 @@
+<div align="center">
+
+![Q-Capture toolbar](assets/branding/q-capture-toolbar.png)
+
 # Q-Capture
 
-Q-Capture is Smart Quick Capture for Windows: fast screen capture, editing,
-redaction, image customization and fully offline OCR in English, Vietnamese
-and Korean.
+### Smart Quick Capture for Windows
+
+[![Latest Release](https://img.shields.io/github/v/release/wangdigi/Q-Capture-Releases?label=latest)](https://github.com/wangdigi/Q-Capture-Releases/releases/latest)
+![Windows x64](https://img.shields.io/badge/Windows-x64-6940a0)
+![Freeware](https://img.shields.io/badge/license-proprietary%20freeware-6940a0)
+![Offline OCR](https://img.shields.io/badge/OCR-offline-6940a0)
+![Languages](https://img.shields.io/badge/UI-English%20%7C%20Vietnamese%20%7C%20Korean-6940a0)
+
+</div>
+
+Q-Capture is a lightweight, privacy-focused Windows screen capture utility
+with editing, redaction, image customization and offline OCR. It runs locally
+without telemetry or automatic network transmission.
 
 ## Download
 
-Download the latest Windows x64 portable ZIP from GitHub Releases. Extract it
-to a user-writable folder and run `QCapture.exe`; administrator privileges are
-not required. Q-Capture is freeware and proprietary closed source.
+Download **Q-Capture v1.3.0** from the [draft release page](https://github.com/wangdigi/Q-Capture-Releases/releases/tag/untagged-d39c8c514b15996bf5a1).
+The portable Windows x64 ZIP needs no installer or administrator privileges.
 
-Verify downloads with `SHA256SUMS.txt`:
+The current executable is **not Authenticode-signed**. Verify the supplied
+`SHA256SUMS.txt` before running it:
 
 ```powershell
 Get-FileHash .\QCapture-1.3.0-win-x64.zip -Algorithm SHA256
 ```
 
-The v1.3.0 build is not Authenticode-signed. Confirm the checksum before use.
+## Capture and edit
 
-## Features
+![Region capture](assets/screenshots/region-capture.png)
 
-- Region, window, screen and shape capture with multi-monitor/DPI support.
-- Editor annotations, blur/pixelate and solid redaction.
-- Watermark, timestamp and border customization.
-- Clipboard and image export.
-- Offline OCR with English, Vietnamese and Korean models.
-- English, Vietnamese and Korean interface.
-- System tray and optional taskbar integration.
+Capture regions, windows, full screens, freehand shapes and ellipses across
+multi-monitor mixed-DPI layouts. Open the result in Q-Editor for annotation,
+crop, resize, blur, pixelate and export.
+
+![Editor](assets/screenshots/editor.png)
+
+![Solid redaction](assets/screenshots/solid-redaction.png)
+
+Solid redaction permanently conceals selected pixels in exported images.
+
+## Offline OCR
+
+Extract text locally from captures and imported images using bundled Tesseract
+models for English, Vietnamese and Korean. OCR does not upload images or text
+and does not alter the source image.
+
+## Customization and workflow
+
+Configure watermark, date/time and image border decoration in Settings. Use
+global hotkeys, clipboard export, the system tray and optional taskbar icon.
+
+![Settings](assets/screenshots/settings-dark.png)
+
+![Korean settings](assets/screenshots/settings-korean.png)
 
 ## Requirements
 
-Windows 10 or later, x64 hardware, and a user-writable extraction folder.
+Windows 10 or later on x64 hardware. Extract the portable ZIP to a
+user-writable folder and run `QCapture.exe`.
 
-## Privacy and support
+## Privacy, licensing and support
 
-Q-Capture performs capture and OCR locally without telemetry or automatic
-network transmission. See [PRIVACY.md](PRIVACY.md) and the
-[user guide](https://q-capture.hvhdigi.com/docs/). Security reports should be
-sent privately; see [SECURITY.md](SECURITY.md).
+Q-Capture is proprietary closed-source freeware published by HVH Digi. See
+[LICENSE.txt](LICENSE.txt), [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md)
+and [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
-Website: https://q-capture.hvhdigi.com/
+Website: [q-capture.hvhdigi.com](https://q-capture.hvhdigi.com/) ·
+[User guide](https://q-capture.hvhdigi.com/docs/)
+
+Copyright (c) 2026 Hoang Van Hoi (Wang) / HVH Digi.
