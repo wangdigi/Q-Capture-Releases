@@ -1,0 +1,6 @@
+Q-Capture is proprietary closed-source freeware published by HVH Digi.
+
+Permission is granted to download and use the unmodified application for
+personal and internal business purposes. Redistribution of modified versions,
+decompilation, reverse engineering, and commercial resale are not permitted.
+All rights not expressly granted are reserved by Hoang Van Hoi (Wang).

@@ -1,0 +1,12 @@
+artifacts/
+*.exe
+*.zip
+*.pdb
+*.cs
+*.xaml
+src/
+tests/
+tools/
+.vs/
+bin/
+obj/

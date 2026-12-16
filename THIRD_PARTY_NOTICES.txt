@@ -1,0 +1,48 @@
+Q-Capture 1.3.0 - Third-Party Notices
+=====================================
+
+Q-Capture remains an offline application. The components below are redistributed only
+inside the portable package and are not contacted or downloaded at runtime.
+
+OCR engine and managed wrapper
+------------------------------
+- Tesseract OCR 5.2.0, Copyright 2006 Google Inc. and contributors.
+  Source: https://github.com/tesseract-ocr/tesseract/tree/5.2.0
+- Tesseract .NET wrapper 5.2.0, Copyright 2012-2022 Charles Weld.
+  Package: Tesseract 5.2.0 (NuGet); source: https://github.com/charlesw/tesseract
+- License: Apache License 2.0. See licenses/APACHE-2.0.txt.
+
+OCR language models
+-------------------
+- tessdata_fast eng, vie and kor models from commit
+  87416418657359cb625c412a48b6e1d6d41c29bd.
+  Source: https://github.com/tesseract-ocr/tessdata_fast/tree/87416418657359cb625c412a48b6e1d6d41c29bd
+- License: Apache License 2.0. See licenses/APACHE-2.0.txt.
+
+  eng.traineddata SHA256: 7D4322BD2A7749724879683FC3912CB542F19906C83BCC1A52132556427170B2
+  vie.traineddata SHA256: 79DF64CAF7BCFB2A27DF5042ECB6121E196EADA34DA774956995747636D5BFA1
+  kor.traineddata SHA256: 6B85E11D9BBF07863B97B3523B1B112844C43E713DF8B66418A081FD1060B3B2
+
+Native imaging dependencies
+---------------------------
+- Leptonica 1.82.0: BSD 2-Clause; see licenses/LEPTONICA.txt.
+- The packaged Leptonica binary was built with statically linked image libraries listed
+  by its upstream build instructions: giflib, libjpeg-turbo, xz/liblzma, libpng,
+  libtiff and zlib. Their required notices are preserved in licenses/GIFLIB.txt,
+  licenses/LIBJPEG-TURBO.txt, licenses/XZ-UTILS.txt, licenses/LIBPNG.txt,
+  licenses/LIBTIFF.txt and licenses/ZLIB.txt.
+
+Microsoft runtimes
+------------------
+- The self-contained application includes Microsoft .NET runtime components. See
+  licenses/DOTNET-LICENSE.txt and licenses/DOTNET-THIRD-PARTY-NOTICES.txt.
+- App-local Microsoft Visual C++ 2015-2022 x64 runtime files are redistributed to permit
+  portable, standard-user execution: msvcp140.dll, vcruntime140.dll and
+  vcruntime140_1.dll, version 14.42.34433.0. These files remain subject to the Microsoft
+  Software License Terms and the Visual Studio Distributable Code terms:
+  https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files
+
+The Apache, BSD, MIT-style, libpng, libtiff and zlib licenses listed above permit
+redistribution in proprietary freeware when their notice conditions are retained. The
+Microsoft runtime files are redistributable code subject to the distributor holding the
+applicable Microsoft/Visual Studio license entitlement.
