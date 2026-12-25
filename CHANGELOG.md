@@ -4,6 +4,13 @@ All notable changes to Q-Capture are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 uses [Semantic Versioning](https://semver.org/).
 
+## [1.3.2] — 2026-12-25
+
+### Added
+- Mouse-wheel editor zoom from 10% to 800%, anchored around the pointer.
+- Auto Detect OCR using bundled English, Vietnamese and Korean models, with manual override.
+- Visible Open action label in Q-Editor.
+
 ## [Unreleased] — 2026-12-16
 
 ### Security

@@ -20,14 +20,14 @@ without telemetry or automatic network transmission.
 
 ## Download
 
-Download **Q-Capture v1.3.0** from the [latest release](https://github.com/wangdigi/Q-Capture-Releases/releases/tag/v1.3.0).
+Download **Q-Capture v1.3.2** from the [latest release](https://github.com/wangdigi/Q-Capture-Releases/releases/tag/v1.3.2).
 The portable Windows x64 ZIP needs no installer or administrator privileges.
 
 The current executable is **not Authenticode-signed**. Verify the supplied
 `SHA256SUMS.txt` before running it:
 
 ```powershell
-Get-FileHash .\QCapture-1.3.0-win-x64.zip -Algorithm SHA256
+Get-FileHash .\QCapture-1.3.2-win-x64.zip -Algorithm SHA256
 ```
 
 ## Capture and edit
