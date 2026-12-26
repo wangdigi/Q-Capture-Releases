@@ -22,6 +22,13 @@ uses [Semantic Versioning](https://semver.org/).
 ### Security
 - Existing offline OCR, solid redaction, native DLL loading controls and privacy guarantees preserved.
 
+## [1.3.3-hf.1] — 2026-12-26
+
+### Fixed
+- Removed the duplicate Q-Editor title bar, duplicate controls and decorative header text.
+- Refined Smart Quick Capture and Q-Editor toolbar spacing while preserving native window
+  management and all capture, OCR, editing, redaction, export and security behavior.
+
 ## [Unreleased] — 2026-12-16
 
 ### Security
