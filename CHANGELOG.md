@@ -29,6 +29,12 @@ uses [Semantic Versioning](https://semver.org/).
 - Refined Smart Quick Capture and Q-Editor toolbar spacing while preserving native window
   management and all capture, OCR, editing, redaction, export and security behavior.
 
+## [1.3.4] — 2026-12-26
+
+### Changed
+- Consolidated the verified v1.3.3 HF1 UI refinement into the stable 1.3.4 release.
+- Updated application and MSIX metadata to 1.3.4.0 without adding new functionality.
+
 ## [Unreleased] — 2026-12-16
 
 ### Security

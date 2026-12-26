@@ -20,15 +20,15 @@ without telemetry or automatic network transmission.
 
 ## Download
 
-Download **Q-Capture v1.3.3 HF1** from the [hotfix release](https://github.com/wangdigi/Q-Capture-Releases/releases/tag/v1.3.3-hf.1).
-The original [v1.3.3 release](https://github.com/wangdigi/Q-Capture-Releases/releases/tag/v1.3.3) remains available unchanged.
+Download **Q-Capture v1.3.4** from the [stable release](https://github.com/wangdigi/Q-Capture-Releases/releases/tag/v1.3.4).
+The original v1.3.0 through v1.3.3 releases remain available in the release archive.
 The portable Windows x64 ZIP needs no installer or administrator privileges.
 
 The current executable is **not Authenticode-signed**. Verify the supplied
 `SHA256SUMS.txt` before running it:
 
 ```powershell
-Get-FileHash .\QCapture-1.3.3-hf.1-win-x64.zip -Algorithm SHA256
+Get-FileHash .\QCapture-1.3.4-win-x64.zip -Algorithm SHA256
 ```
 
 ## Capture and edit
@@ -45,11 +45,19 @@ crop, resize, blur, pixelate and export.
 
 Solid redaction permanently conceals selected pixels in exported images.
 
+The editor preserves native image resolution and provides mouse-wheel zoom, 100% and Fit
+controls, image dimensions and size information, compact Color/Thickness/Size controls,
+Open Image, Extract Text, Copy and Save. It uses one native Windows title bar and standard
+maximize, minimize, restore and Taskbar behavior.
+
 ## Offline OCR
 
 Extract text locally from captures and imported images using bundled Tesseract
 models for English, Vietnamese and Korean. OCR does not upload images or text
 and does not alter the source image.
+
+Automatic detection supports mixed English, Vietnamese and Korean text; manual language
+selection remains available.
 
 ## Customization and workflow
 
