@@ -28,7 +28,7 @@ The current executable is **not Authenticode-signed**. Verify the supplied
 `SHA256SUMS.txt` before running it:
 
 ```powershell
-Get-FileHash .\QCapture-1.3.3-win-x64.zip -Algorithm SHA256
+Get-FileHash .\QCapture-1.3.3-hf.1-win-x64.zip -Algorithm SHA256
 ```
 
 ## Capture and edit
