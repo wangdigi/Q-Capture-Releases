@@ -11,6 +11,17 @@ uses [Semantic Versioning](https://semver.org/).
 - Auto Detect OCR using bundled English, Vietnamese and Korean models, with manual override.
 - Visible Open action label in Q-Editor.
 
+## [1.3.3] — 2026-12-26
+
+### Added
+- Sharp vector branding, direct Open Image and drag-and-drop workflows.
+- Dynamic localized hotkey tooltips and compact editor image information controls.
+- Native-resolution capture with mouse-wheel zoom, Fit and explicit 100% controls.
+- Editor-first capture workflow with explicit save.
+
+### Security
+- Existing offline OCR, solid redaction, native DLL loading controls and privacy guarantees preserved.
+
 ## [Unreleased] — 2026-12-16
 
 ### Security
